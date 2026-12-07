@@ -6,19 +6,22 @@ import { Calendar, MapPin, ChevronDown } from "lucide-react";
 
 const EXPERIENCES = [
   {
-    title: "Software Architect/Developer",
+    title: "Full-Stack Developer & R&D Lead",
     company: "Techvibes International Limited",
     location: "FCT Abuja, Nigeria",
     duration: "Dec 2022 – Sep 2026",
     description:
-      "Led product updates, supervised interns, and delivered performant user interfaces. Built scalable applications including a school management system and subscription platform. Collaborated on API integrations, performed code reviews, and implemented optimised SQL queries and unit tests.",
+      "Led full-stack product development and research initiatives, translating business requirements into scalable software solutions. Architected and developed web applications, SaaS platforms, subscription systems, and internal tools. Provided technical direction, supervised interns, reviewed code, and improved engineering practices. Worked across frontend, backend, database architecture, API integrations, and cloud infrastructure to deliver reliable, high-performing products.",
     highlights: [
-      "Product Engineering",
-      "Team Leadership",
-      "Data Architecture",
-      "Subscription Systems"
+      "Full-Stack Product Engineering",
+      "Technical Leadership & Mentorship",
+      "Research & Development",
+      "Software Architecture",
+      "SaaS & Subscription Platforms",
+      "Database Design & Optimisation"
     ]
   },
+
   {
     title: "Frontend Developer - Contract",
     company: "Oaks Intelligence Limited",

@@ -526,21 +526,27 @@ export default function Home() {
           </motion.div>
           <div className="experience-list">
             <div>
-              <span>2022 — Present</span>
+              <span>Dec 2022 — Present</span>
               <section>
-                <h3>Software Architect / Developer</h3>
-                <p>Techvibes International</p>
+                <h3>Full-Stack Developer & R&D Lead</h3>
+                <p>Techvibes International Limited</p>
               </section>
               <b>
-                Led product engineering, coached developers and delivered
-                scalable education and subscription systems.
+                Led full-stack product development and research initiatives,
+                translating business requirements into scalable software
+                solutions. Architected and developed web applications, SaaS
+                platforms, subscription systems, and internal tools. Provided
+                technical direction, supervised interns, reviewed code, and
+                improved engineering practices. Worked across frontend, backend,
+                database architecture, API integrations, and cloud
+                infrastructure to deliver reliable, high-performing products.
               </b>
             </div>
             <div>
-              <span>2023 — 2024</span>
+              <span>Sep 2023 — Aug 2024</span>
               <section>
                 <h3>Frontend Developer, Contract</h3>
-                <p>Oaks Intelligence</p>
+                <p>Oaks Intelligence Limited</p>
               </section>
               <b>
                 Built durable React systems and high-fidelity product interfaces
@@ -548,14 +554,14 @@ export default function Home() {
               </b>
             </div>
             <div>
-              <span>2020 — 2022</span>
+              <span>May 2020 — Nov 2022</span>
               <section>
                 <h3>Full-stack Developer</h3>
                 <p>Independent / Fiverr</p>
               </section>
               <b>
-                Partnered directly with global clients to ship reliable Laravel
-                and JavaScript applications.
+                Partnered directly with global clients to ship reliable PHP and
+                JavaScript applications.
               </b>
             </div>
           </div>
